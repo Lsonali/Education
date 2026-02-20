@@ -1,0 +1,18 @@
+{
+  "teachers": [
+    {
+      "id": "54d6",
+      "teachername": "Abc",
+      "email": "abc@gmail.com",
+      "password": "1234",
+      "age": "25"
+    },
+    {
+      "id": "6bfc",
+      "teachername": "jhjhkjhkj",
+      "email": "sahoosona555@gmail.com",
+      "password": "1234567",
+      "age": "24"
+    }
+  ]
+}
